@@ -4,5 +4,4 @@ El usuario entra en el programa pretendiendo entrar en Netflix, pero al introduc
 
 ## Guía de uso
 Al abrir el programa, se piden los datos del usuario
-![WhatsApp Image 2022-05-27 at 5 57 30 PM](https://user-images.githubusercontent.com/101069400/170790419-a99d6d55-96c4-4ee8-83c5-e78267ee3570.jpeg)
-.
+<img width="876" alt="Captura de pantalla 2022-05-27 a las 23 14 52" src="https://user-images.githubusercontent.com/101069400/170790525-5dfce508-0796-4b38-9d36-9323baa9c8dc.png">
