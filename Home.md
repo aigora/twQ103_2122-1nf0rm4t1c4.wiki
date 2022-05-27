@@ -42,6 +42,6 @@ Este fichero guarda las 10 preguntas difíciles, divididas en bloques. Al igual 
 ![WhatsApp Image 2022-05-27 at 11 46 44 PM](https://user-images.githubusercontent.com/100795936/170793711-68b31a20-33c1-4320-9b92-ad9806e21453.jpeg)
 
 Pistas codigo.txt 
-Este fichero guarda las 7 pistas por las cuales el usuario tiene que adviniar la contraseña final, divididas en bloques. La primera línea es una combinación de números y la segunda es la descripción de lo bien o mal que están colocados con respecto al último código que tiene que adivinar. 
+Este fichero guarda las 7 pistas por las cuales el usuario tiene que adviniar la contraseña final. Cada linea es una pista. Primero está la combinación de números y despues la descripción de lo bien o mal que están colocados con respecto al último código que tiene que adivinar. 
 ![WhatsApp Image 2022-05-27 at 11 48 26 PM](https://user-images.githubusercontent.com/100795936/170793771-2989a198-4737-4c3d-93b8-369dabc4cb76.jpeg)
 
