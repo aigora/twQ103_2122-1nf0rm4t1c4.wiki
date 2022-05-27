@@ -28,7 +28,7 @@ Finalizadas las preguntas o las vidas, el jugador debe introducir cuál cree que
 En el caso de querer salir del juego, el usuario deberá responder una última pregunta para confirmar su elección. Si el usuario pulsa 1, estará confirmando su decisión, y perderá la cuenta. Si pulsa 2, el juego le devolverá al menú.
 <img width="1133" alt="Captura de pantalla 2022-05-27 a las 23 36 43" src="https://user-images.githubusercontent.com/101069400/170792225-f9bfb502-7069-4f76-bbc0-342121cddcf1.png">
 
-##Explicacion de los ficheros:
+## Explicacion de los ficheros:
 Datos usuarios.txt
 
 En este fichero se guardan los datos de los usuarios para comprobar si han sido ya registrados o no. En cada línea se guarda un jugador, primero el nombre y luego la contraseña.
