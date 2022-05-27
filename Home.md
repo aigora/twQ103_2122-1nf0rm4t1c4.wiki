@@ -34,7 +34,6 @@ Datos usuarios.txt
 En este fichero se guardan los datos de los usuarios para comprobar si han sido ya registrados o no. En cada línea se guarda un jugador, primero el nombre y luego la contraseña.
 ![WhatsApp Image 2022-05-27 at 11 47 34 PM](https://user-images.githubusercontent.com/100795936/170793774-1c187909-59ac-4008-b9f8-13ade6101fc2.jpeg)
 
-
 Preguntas facil.txt 
 Este fichero guarda las 7 preguntas fáciles, divididas en bloques. La primera línea es la primera pregunta, cada una de las opciones en las siguientes líneas y por último la opción correcta. 
 
