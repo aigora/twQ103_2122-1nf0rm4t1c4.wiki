@@ -5,3 +5,15 @@ El usuario entra en el programa pretendiendo entrar en Netflix, pero al introduc
 ## Guía de uso
 Al abrir el programa, se piden los datos del usuario
 <img width="876" alt="Captura de pantalla 2022-05-27 a las 23 14 52" src="https://user-images.githubusercontent.com/101069400/170790525-5dfce508-0796-4b38-9d36-9323baa9c8dc.png">
+
+Dichos datos, se comparan con los anteriormente registrados y si el usuario ya existe aparece el siguiente mensaje y se cierra el programa
+<img width="428" alt="Captura de pantalla 2022-05-27 a las 23 20 35" src="https://user-images.githubusercontent.com/101069400/170790837-806a5e21-00d1-46b6-a925-884ed72a7f3f.png">
+
+Si, por el contrario, el usuario es nuevo, se imprime la explicación del juego y el menú de inicio.
+<img width="1148" alt="Captura de pantalla 2022-05-27 a las 23 22 02" src="https://user-images.githubusercontent.com/101069400/170790963-7d66e0d3-2aa0-4e1e-beae-c91b79e42877.png">
+
+MODO FÁCIL:
+En el modo fácil aparecerán 7 preguntas tipo test. El jugador recibirá tantas pistas como preguntas acierte. Si falla, perderá una vida y no recibirá pista.
+Una vez finalizadas todas las preguntas o las vidas, el jugador tiene una oportunidad para introducir el código. Si falla perderá su cuenta de Netflix. 
+<img width="635" alt="Captura de pantalla 2022-05-27 a las 23 28 05" src="https://user-images.githubusercontent.com/101069400/170791557-67cd2552-b77d-4a39-8b28-3e1afd4c0d1f.png">
+<img width="563" alt="Captura de pantalla 2022-05-27 a las 23 28 28" src="https://user-images.githubusercontent.com/101069400/170791560-1fa2d8a0-6a06-4ca6-b882-f462754e201a.png">
